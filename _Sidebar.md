@@ -1,4 +1,5 @@
 - [FAQ - Frequently Asked Questions](https://github.com/nesfit/ICS/wiki#faq---frequently-asked-questions)
+  - [Projekt CookBook nelze vůbec spustit](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-nelze-v%C5%AFbec-spustit)
 - [Administrativní dotazy](https://github.com/nesfit/ICS/wiki#administrativn%C3%AD-dotazy)
   - [Budou povoleny záznamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-z%C3%A1znamy)
   - [Budou povoleny streamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-streamy)
