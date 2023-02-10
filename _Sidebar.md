@@ -1,4 +1,3 @@
-[Home](https://github.com/nesfit/ICS/wiki)
 - [FAQ - Frequently Asked Questions](https://github.com/nesfit/ICS/wiki#faq---frequently-asked-questions)
 - [Administrativní dotazy](https://github.com/nesfit/ICS/wiki#administrativn%C3%AD-dotazy)
   - [Budou povoleny záznamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-z%C3%A1znamy)
