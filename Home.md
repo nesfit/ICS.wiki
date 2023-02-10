@@ -1,4 +1,5 @@
 # FAQ - Frequently Asked Questions
+[Projekt CookBook nelze vůbec spustit](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-nelze-v%C5%AFbec-spustit)
 
 ## Administrativní dotazy
 
