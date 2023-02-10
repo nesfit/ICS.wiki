@@ -1,0 +1,7 @@
+[Home](https://github.com/nesfit/ICS/wiki)
+- [FAQ - Frequently Asked Questions](https://github.com/nesfit/ICS/wiki#faq---frequently-asked-questions)
+- [Administrativní dotazy](https://github.com/nesfit/ICS/wiki#administrativn%C3%AD-dotazy)
+  - [Budou povoleny záznamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-z%C3%A1znamy)
+  - [Budou povoleny streamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-streamy)
+  - [Budete komunikovat na Discord?](https://github.com/nesfit/ICS/wiki#budete-komunikovat-na-discord)
+- [Dotazy k projektu](https://github.com/nesfit/ICS/wiki#dotazy-k-projektu)
