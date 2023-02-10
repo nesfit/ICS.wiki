@@ -1,5 +1,6 @@
 - [FAQ - Frequently Asked Questions](https://github.com/nesfit/ICS/wiki#faq---frequently-asked-questions)
   - [Projekt CookBook nelze vůbec spustit](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-nelze-v%C5%AFbec-spustit)
+  - [Projekt CookBook se spustí ale následně spadne s problémem při připojení do databáze](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-se-spust%C3%AD-ale-n%C3%A1sledn%C4%9B-spadne-s-probl%C3%A9mem-p%C5%99i-p%C5%99ipojen%C3%AD-do-datab%C3%A1ze)
 - [Administrativní dotazy](https://github.com/nesfit/ICS/wiki#administrativn%C3%AD-dotazy)
   - [Budou povoleny záznamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-z%C3%A1znamy)
   - [Budou povoleny streamy?](https://github.com/nesfit/ICS/wiki#budou-povoleny-streamy)
