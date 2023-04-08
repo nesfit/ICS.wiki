@@ -1,6 +1,7 @@
 # FAQ - Frequently Asked Questions
 - [Projekt CookBook nelze vůbec spustit](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-nelze-v%C5%AFbec-spustit)
 - [Projekt CookBook se spustí ale následně spadne s problémem při připojení do databáze](https://github.com/nesfit/ICS/wiki/Projekt-CookBook-se-spust%C3%AD-ale-n%C3%A1sledn%C4%9B-spadne-s-probl%C3%A9mem-p%C5%99i-p%C5%99ipojen%C3%AD-do-datab%C3%A1ze)
+- [DevOps CI Pipeline sample](https://github.com/nesfit/ICS/wiki/DevOps-CI-Pipeline-sample)
 
 ## Administrativní dotazy
 
