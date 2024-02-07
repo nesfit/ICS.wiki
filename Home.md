@@ -7,11 +7,11 @@
 
 ### Budou povoleny **záznamy**?
 
-ANO. Na fakultním video serveru naleznete záznamy ihned po zveřejnění. Pokud se Vám zdá, že záznam nebyl dlouho zveřejněn, upozorněte přednášejícího.
+ANO, ale nejsou automaticky zveřejňovány. Záznamy jsou ihned dostupné na YouTube sdílení. V případě potřeby zveřejnění záznamů kontaktujte granta.
 
 ### Budou povoleny **streamy**? 
 
-ANO. Stream bude probíhat standardním způsobem přes YouTube. Odkaz na playlist naleznete v kartě předmětu.
+ANO. Stream bude probíhat standardním způsobem přes YouTube. Odkaz na playlist naleznete na kartě předmětu.
 
 ### Budete komunikovat na Discord?
 
